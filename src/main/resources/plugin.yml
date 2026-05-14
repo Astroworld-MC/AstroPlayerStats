@@ -1,0 +1,26 @@
+name: AstroPlayerStats
+version: ${project.version}
+main: com.astroworld.playerstats.AstroPlayerStats
+api-version: '1.20'
+author: Astroworld
+description: Lightweight player statistics tracker with SQLite storage
+website: https://astroworldmc.com
+softdepend:
+  - PlaceholderAPI
+
+commands:
+  stats:
+    description: View player statistics
+    usage: /<command> [player|reload]
+    permission: astrostats.command
+
+permissions:
+  astrostats.command:
+    description: View your own stats
+    default: true
+  astrostats.others:
+    description: View other players' stats
+    default: true
+  astrostats.reload:
+    description: Reload the plugin config
+    default: op

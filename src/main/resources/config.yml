@@ -1,0 +1,16 @@
+# AstroPlayerStats Configuration
+# https://astroworldmc.com
+
+# Auto-save interval in ticks (20 ticks = 1 second, 6000 = 5 minutes)
+auto-save-interval: 6000
+
+# Which stats to track
+track:
+  blocks-broken: true
+  blocks-placed: true
+  mob-kills: true
+  deaths: true
+
+# Message formatting
+messages:
+  prefix: "§6§lStats §8|"
